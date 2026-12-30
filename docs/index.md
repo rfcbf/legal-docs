@@ -9,8 +9,8 @@ Termos de Uso e Política de Privacidade dos apps de Renato Ferraz.
 
 ## MediCasa
 
-- Português: [Termos de Uso](medicasa/termos-de-uso.md) · [Política de Privacidade](medicasa/politica-privacidade.md) · [Suporte](medicasa/suporte.md)
-- English: [Terms of Use](medicasa/en/terms-of-use.md) · [Privacy Policy](medicasa/en/privacy-policy.md) · [Support](medicasa/en/support.md)
+- Português: [Termos de Uso](medicasa/termos-de-uso.md) · [Política de Privacidade](medicasa/politica-privacidade.md) · [Suporte](medicasa/suporte.md) · [Termos de Uso no Android](medicasa/termos-de-uso-android.md)
+- English: [Terms of Use](medicasa/en/terms-of-use.md) · [Privacy Policy](medicasa/en/privacy-policy.md) · [Support](medicasa/en/support.md) · [Terms of Use on Android](medicasa/en/terms-of-use-android.md)
 
 ## Parcelamento
 
