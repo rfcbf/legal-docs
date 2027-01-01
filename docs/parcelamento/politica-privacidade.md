@@ -6,7 +6,7 @@ lang: pt
 # Política de Privacidade do Parcelamento
 
 **Data de vigência:** 7 de novembro de 2026
-**Última atualização:** 7 de novembro de 2026
+**Última atualização:** 1º de janeiro de 2027
 
 O Parcelamento é um aplicativo de controle de compras parceladas, a pagar e a receber (cartões de crédito, faturas, carnês, boletos, empréstimos, credores, pessoas, categorias, lembretes e alarmes), desenvolvido por Renato Ferraz ("desenvolvedor", "nós"). Esta Política de Privacidade explica quais dados o app trata, onde ficam e como você pode controlá-los.
 
@@ -50,6 +50,10 @@ Alguns ajustes ficam **só no aparelho**, fora do iCloud, como indicado na próp
 - **Ao abrir as telas da Comunidade:** o app pede o conteúdo ao servidor do UAPP informando qual é o app e o idioma. Como em qualquer acesso à internet, o servidor recebe o endereço IP da conexão.
 
 Nenhum parcelamento, valor, cartão ou outro dado financeiro vai para o UAPP.
+
+### Dados guardados no seu Google Drive (opcional)
+
+- **Google Drive (opcional):** se você ligar a sincronização com o Google Drive (hoje disponível no Parcelamento para Android), o Parcelamento guarda uma cópia dos seus dados numa pasta oculta do seu próprio Google Drive, reservada ao app (escopo `drive.appdata`). O app não vê nem mexe nos outros arquivos do seu Drive. Esses dados ficam só na sua conta Google; não passam por servidores nossos nem são compartilhados com terceiros. Você pode desligar a sincronização no app e apagar os dados em Google Drive > Configurações > Gerenciar apps. O uso de informações recebidas das APIs do Google segue a [Política de Dados do Usuário dos Serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de uso limitado.
 
 ### O que o app NÃO coleta
 

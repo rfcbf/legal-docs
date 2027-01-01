@@ -1,7 +1,7 @@
 # Política de Privacidade do PontoCerto
 
 **Data de vigência:** 10 de agosto de 2026
-**Última atualização:** 21 de outubro de 2026
+**Última atualização:** 1º de janeiro de 2027
 
 O PontoCerto é um aplicativo pessoal de controle de ponto e cálculo de horas de trabalho, desenvolvido por Renato Ferraz ("desenvolvedor", "nós"). Esta Política de Privacidade explica quais dados o app trata, onde ficam armazenados e como você pode controlá-los.
 
@@ -39,6 +39,10 @@ Ao usar o PontoCerto, você concorda com as práticas descritas aqui. Se não co
 - **Compras e assinaturas:** feitas pela App Store. A Apple processa o pagamento; o app recebe só a confirmação de que a assinatura está ativa.
 - **Alarmes e notificações:** o app usa o AlarmKit e as notificações do sistema; o agendamento fica no próprio sistema operacional.
 - **Câmera e fotos:** usadas apenas quando você escolhe tirar ou selecionar a foto do perfil. Nada é enviado sem a sua ação.
+
+### Dados guardados no seu Google Drive (opcional)
+
+- **Google Drive (opcional):** se você ligar a sincronização com o Google Drive (hoje disponível no PontoCerto para Android), o PontoCerto guarda uma cópia dos seus dados numa pasta oculta do seu próprio Google Drive, reservada ao app (escopo `drive.appdata`). O app não vê nem mexe nos outros arquivos do seu Drive. Esses dados ficam só na sua conta Google; não passam por servidores nossos nem são compartilhados com terceiros. Você pode desligar a sincronização no app e apagar os dados em Google Drive > Configurações > Gerenciar apps. O uso de informações recebidas das APIs do Google segue a [Política de Dados do Usuário dos Serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de uso limitado.
 
 ### O que o app NÃO coleta
 
