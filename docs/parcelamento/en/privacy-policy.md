@@ -6,7 +6,7 @@ lang: en
 # Parcelamento Privacy Policy
 
 **Effective date:** November 7, 2026
-**Last updated:** November 7, 2026
+**Last updated:** January 1, 2027
 
 Parcelamento is an app for tracking installment purchases, both the ones you pay and the ones you receive (credit cards, statements, payment booklets, bank slips, loans, creditors, people, categories, reminders and alarms), developed by Renato Ferraz ("developer", "we"). This Privacy Policy explains what data the app handles, where it is stored and how you can control it.
 
@@ -50,6 +50,10 @@ Some settings stay **only on the device**, outside iCloud, as shown on the scree
 - **When you open the Community screens:** the app requests the content from the UAPP server, telling it which app and language are in use. As with any internet access, the server receives the connection's IP address.
 
 No installment plan, amount, card or other financial data is sent to UAPP.
+
+### Data stored in your Google Drive (optional)
+
+- **Google Drive (optional):** if you turn on Google Drive sync (currently available in Parcelamento for Android), Parcelamento stores a copy of your data in a hidden, app-only folder in your own Google Drive (`drive.appdata` scope). The app cannot see or change any other files in your Drive. This data stays in your Google account only; it does not go through our servers and is not shared with third parties. You can turn sync off in the app and delete the data in Google Drive > Settings > Manage apps. Parcelamento's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ### What the app does NOT collect
 

@@ -1,7 +1,7 @@
 # Privacy Policy for PontoCerto
 
 **Effective date:** August 10, 2026
-**Last updated:** October 21, 2026
+**Last updated:** January 1, 2027
 
 PontoCerto is a personal work time-tracking and hours-calculation app developed by Renato Ferraz ("developer," "we"). This Privacy Policy explains what data the app handles, where it is stored, and how you can control it.
 
@@ -39,6 +39,10 @@ By using PontoCerto, you agree to the practices described here. If you do not ag
 - **Purchases and subscriptions:** made through the App Store. Apple processes the payment; the app only receives confirmation that the subscription is active.
 - **Alarms and notifications:** the app uses AlarmKit and system notifications; scheduling stays in the operating system.
 - **Camera and photos:** used only when you choose to take or pick your profile photo. Nothing is sent without your action.
+
+### Data stored in your Google Drive (optional)
+
+- **Google Drive (optional):** if you turn on Google Drive sync (currently available in PontoCerto for Android), PontoCerto stores a copy of your data in a hidden, app-only folder in your own Google Drive (`drive.appdata` scope). The app cannot see or change any other files in your Drive. This data stays in your Google account only; it does not go through our servers and is not shared with third parties. You can turn sync off in the app and delete the data in Google Drive > Settings > Manage apps. PontoCerto's use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
 ### What the app does NOT collect
 
